@@ -6,7 +6,7 @@ pins **IO0 to IO6** to scroll. No extra parts, no receiver, no driver.
 
 ![How to use the Elyssa air mouse](docs/images/how_to_use.gif)
 
-*Simplified drawing, not the exact board layout.*
+*Real photo of Elyssa; the screen and finger are drawn.*
 
 | Action | How |
 |---|---|
