@@ -1,0 +1,7 @@
+build/
+*.bin
+*.elf
+*.map
+Thumbs.db
+desktop.ini
+.DS_Store
