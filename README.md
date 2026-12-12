@@ -4,6 +4,10 @@ A wireless **Bluetooth LE mouse** made with [Elyssa](https://github.com/moovma),
 ESP32-S3 board. Wave it to move the arrow, press **BOOT** to click, slide a finger along the
 pins **IO0 to IO6** to scroll. No extra parts, no receiver, no driver.
 
+![How to use the Elyssa air mouse](docs/images/how_to_use.gif)
+
+*Simplified drawing, not the exact board layout.*
+
 | Action | How |
 |---|---|
 | Move the arrow | turn your wrist left/right and up/down |
